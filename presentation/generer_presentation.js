@@ -29,7 +29,7 @@ async function icon(Comp, color) {
   const pres = new pptxgen();
   pres.layout = "LAYOUT_WIDE"; // 13.333 x 7.5
   pres.title = "DemosVote : audit et sécurisation d'un vote électronique";
-  pres.author = "[Noms du groupe]";
+  pres.author = "Mohamed Taher Belkadhi, Iheb Bani Hamad";
   pres.theme = { headFontFace: THEME.headFontFace, bodyFontFace: THEME.bodyFontFace };
   const C = pres.SchemeColor;
   const W = 13.333;
@@ -97,7 +97,7 @@ async function icon(Comp, color) {
   s.addText("DemosVote", { placeholder: "title" });
   s.addText("Audit et sécurisation d'un contrat de vote électronique", { placeholder: "body" });
   s.addText("Projet blockchain · Solidity 0.8.20 · Remix et Foundry", { x: 0.8, y: 4.5, w: 11.7, h: 0.5, fontSize: 18, color: C.background1, isTextBox: true, margin: 0 });
-  s.addText("[Prénom NOM]  ·  [Prénom NOM]  ·  [Date de l'oral]", { x: 0.8, y: 6.2, w: 11.7, h: 0.5, fontSize: 16, color: C.accent5, isTextBox: true, margin: 0, objectName: "Noms du groupe" });
+  s.addText("Mohamed Taher BELKADHI  ·  Iheb BANI HAMAD", { x: 0.8, y: 6.2, w: 11.7, h: 0.5, fontSize: 16, color: C.accent5, isTextBox: true, margin: 0, objectName: "Noms du groupe" });
   s.addNotes("Personne A (30 s). Bonjour, nous présentons DemosVote, un contrat de vote électronique écrit en Solidity. Notre travail a consisté à l'auditer, à exploiter ses failles avec un contrat d'attaque, à écrire une version sécurisée, puis à prouver avec Foundry que chaque attaque échoue sur cette version. [Remplacer les crochets par vos noms et la date.]");
 
   // 2. Contexte

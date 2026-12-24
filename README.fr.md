@@ -16,8 +16,7 @@ demosvote/
 ├── docs/
 │   ├── audit.md                   étape 1 : fiches des 13 failles + réponses aux questions
 │   ├── etapes_2_3_4.md            scénarios d'attaque, tableau de correspondance, avant/après
-│   ├── remix.md                   pas à pas Remix pour faire les captures d'écran
-│   └── oral.md                    plan des diapositives et fiche de rattrapage du binôme
+│   └── remix.md                   pas à pas Remix pour faire les captures d'écran
 ├── lib/forge-std/                 bibliothèque de tests Foundry (déjà incluse)
 └── foundry.toml                   configuration (solc 0.8.20)
 ```
